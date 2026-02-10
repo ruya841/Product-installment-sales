@@ -1,7 +1,7 @@
-Overview
+# Overview
 A Java-based desktop application designed to facilitate online shopping with flexible payment options. The system allows customers to browse products and choose between full payment or installment plans, while providing administrators with tools to manage inventory and monitor customer data.
 
-Features
+# Features
 👤 Customer Side
 
 User Authentication: Secure login and registration pages with built-in validation for emails and phone numbers using Regular Expressions (Regex).
@@ -25,7 +25,7 @@ Automated Calculations: The system automatically calculates the installment amou
 
 Customer Insights: A view for tracking customer information, purchased products, and their chosen payment methods.
 
-Technical Stack
+# Technical Stack
 
 Language: Java.
 
@@ -38,7 +38,7 @@ Database: SQL-based architecture with tables for adminpage and customerinfos.
 
 Validation: Regex for data integrity.
 
-Database Schema
+# Database Schema
 The project relies on two primary tables:
 
 
@@ -47,7 +47,7 @@ adminpage: Stores product details (ID, Name, Installments, Total Amount, and Ins
 
 customerinfos: Stores user data (Name, Gmail, Password, Gender, Phone Number, Payment Method, and Product ID).
 
-Project Structure
+# Project Structure
 
 5x JFrames 
 
@@ -57,6 +57,6 @@ Project Structure
 
 2x Core Classes 
 
-Developed By
+# Developed By
 
 Rüya Arslan Software Engineering student at Fatih Sultan Mehmet Vakıf University.
